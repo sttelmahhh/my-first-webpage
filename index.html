@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя перша вебсторінка</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #25233a;
+            background: #f5f3fb;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(120deg, #5936a8, #a34cba);
+            color: white;
+            padding: 56px 20px;
+            text-align: center;
+        }
+        header h1 { margin: 0 0 10px; font-size: 2.4rem; }
+        header p { margin: 0; font-size: 1.1rem; }
+        main { max-width: 900px; margin: 32px auto; padding: 0 18px; }
+        section {
+            background: white;
+            padding: 24px;
+            margin-bottom: 20px;
+            border-radius: 14px;
+            box-shadow: 0 5px 18px rgba(40, 25, 70, .08);
+        }
+        h2 { color: #633da5; margin-top: 0; }
+        .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skills span {
+            background: #eee7fa;
+            color: #56348f;
+            padding: 7px 13px;
+            border-radius: 20px;
+        }
+        a.button {
+            display: inline-block;
+            padding: 10px 18px;
+            background: #633da5;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        a.button:hover { background: #48277f; }
+        footer { text-align: center; padding: 22px; color: #6b6678; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Привіт! Це моя вебсторінка</h1>
+        <p>Мій перший HTML-проєкт</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Про мене</h2>
+            <p>Я студентка, яка вивчає програмування та створення вебсайтів.
+               Ця сторінка — мій перший крок у веброзробці.</p>
+        </section>
+
+        <section>
+            <h2>Мої навички</h2>
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Python</span>
+                <span>Робота в команді</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Моя мета</h2>
+            <p>Навчитися створювати зручні, зрозумілі та сучасні вебсторінки,
+               а згодом розробляти повноцінні вебзастосунки.</p>
+            <a class="button" href="https://developer.mozilla.org/uk/docs/Web/HTML"
+               target="_blank" rel="noopener noreferrer">Вивчати HTML</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Навчальний проєкт · 2026</p>
+    </footer>
+</body>
+</html>
